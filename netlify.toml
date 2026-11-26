@@ -1,0 +1,14 @@
+# Netlify deployment config for Bridgework (TanStack Start + Nitro).
+#
+# The build tool detects Netlify automatically and produces:
+#   dist/                          -> static files (Netlify publish dir)
+#   .netlify/functions-internal/   -> the server that renders pages
+#
+# So a plain `npm run build` on Netlify is all that is needed.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
